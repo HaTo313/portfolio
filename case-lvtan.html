@@ -1,0 +1,306 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>绿碳 APP｜袁沐青山 · 作品集</title>
+  <meta name="description" content="绿碳是一个低碳生活 App，《UI界面设计综合实训》课程项目。五个标签栏、三套用户画像、一套写给五个人共用的界面规范。">
+  <meta name="theme-color" content="#ddd6c6">
+
+  <link rel="preload" href="assets/fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/case.css">
+  <script src="assets/js/reveal.js" defer></script>
+  <script src="assets/js/scroll-ui.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__mark" href="index.html">袁沐青山</a>
+      <nav aria-label="主导航">
+        <ul class="nav__links">
+          <li><a href="index.html#works">作品</a></li>
+          <li><a href="index.html#motion">3D 与动效</a></li>
+          <li><a href="index.html#illustration">插画</a></li>
+          <li><a href="index.html#about">关于</a></li>
+          <li><a href="index.html#contact">联系</a></li>
+        </ul>
+      </nav>
+      <a class="nav__cta" href="resume.pdf" download>下载简历</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <article>
+
+      <!-- ===== 封面 ===== -->
+      <header class="case-cover wrap">
+        <div data-reveal>
+          <div class="case-cover__title">
+            <img class="case-icon" src="works/_optimized/icons/lvtan-icon.webp" alt="绿碳 App 启动图标" width="256" height="256">
+            <h1 class="case-title">绿碳</h1>
+          </div>
+          <p class="case-lead">低碳生活 App。五个标签栏把「看资讯、找同好、定计划、换东西、看自己」串成一条线。</p>
+          <p class="case-intro">2024 年 1 月的《UI 界面设计综合实训》，两周、48 学时。小组分工出页面，最后统一到一套规范上。所以这个项目练的不是单页多好看，而是五个人能不能对齐。</p>
+          <div class="case-meta">
+            <span>角色 <b>小组项目 · 主创</b></span>
+            <span>性质 <b>课程实训 · 2 周 · 48 学时</b></span>
+            <span>范围 <b>信息架构 / 界面 / 图标 / 规范</b></span>
+            <span>工具 <b>XMind · Axure · Illustrator · XD</b></span>
+          </div>
+        </div>
+        <figure class="case-cover__portrait" data-reveal style="--i:1">
+          <img src="works/_optimized/lvtan/lvtan-home.webp" alt="绿碳 App 碳主页：个人资料、我的发布与互动数据" width="375" height="812">
+        </figure>
+      </header>
+
+      <!-- ===== 1 背景与用户 ===== -->
+      <section class="section wrap" id="background" aria-labelledby="background-h">
+        <div class="section__head">
+          <h2 class="t-head" id="background-h">背景与用户</h2>
+        </div>
+
+        <div class="duo">
+          <div data-reveal>
+            <p>2023 年全球化石燃料的二氧化碳排放约 368 亿吨，比上一年还多 1.1%。低碳这件事，缺的从来不是道理，是「我今天能做什么」。</p>
+            <p class="mt-3">所以我们没有把它做成一个科普 App。资讯只是入口，真正要回答的是：今天做了什么、还能做什么、做了有什么反馈。</p>
+            <p class="mt-3">竞品看了三个：碳唯面向企业，普通人参与不进去；环保小智功能齐全，但界面粗糙、图片不清；e运维是环保设施管理，离生活太远。三个都不解决「一个普通人今天该做什么」。</p>
+          </div>
+
+          <div data-reveal style="--i:1">
+            <p class="t-meta">三个用户画像，三种动机</p>
+            <ul class="persona">
+              <li><b>马建国</b>　35 岁 · 北京 · 男<span>知道危害，但不知道具体做什么。要的是「告诉我今天做哪三件事」。</span></li>
+              <li><b>陆晓雨</b>　20 岁 · 重庆 · 女<span>想学，但没时间。要的是碎片时间也能完成的小任务。</span></li>
+              <li><b>顾学文</b>　25 岁 · 浙江 · 男<span>一个人做没意思。要的是能找到一起做的人。</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="rivals" data-reveal>
+          <div>
+            <h3>碳唯</h3>
+            <p>面向企业与环境气象，技术成熟、数据可信。劣势：过于专业，老百姓无法参与。</p>
+          </div>
+          <div>
+            <h3>环保小智</h3>
+            <p>环保知识库加地图、课程直播。劣势：界面不够美观，资讯图片不够清晰。</p>
+          </div>
+          <div>
+            <h3>e运维</h3>
+            <p>环保设施大数据管理。劣势：面向企业的一系列服务，不贴近生活。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 2 信息架构 ===== -->
+      <section class="section section--surface" id="ia" aria-labelledby="ia-h">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 class="t-head" id="ia-h">信息架构</h2>
+          </div>
+          <p class="measure">五个标签栏对应五种动作：看、聊、做、换、看自己。碳计划是唯一一个「今天必须打开」的页面，所以它下面还挂了知识库和活动。</p>
+
+          <div class="ia ia--5">
+            <div class="ia__col" data-reveal>
+              <h3>碳资讯</h3>
+              <p class="ia__role">看</p>
+              <ul class="ia__list">
+                <li>低碳资讯流<span class="ia__sub">按主题分类浏览</span></li>
+                <li>主页菜单<span class="ia__sub">五个标签栏的入口都从这里分发</span></li>
+              </ul>
+            </div>
+
+            <div class="ia__col" data-reveal style="--i:1">
+              <h3>碳圈</h3>
+              <p class="ia__role">聊</p>
+              <ul class="ia__list">
+                <li>碳友圈<span class="ia__sub">身边同好的动态</span></li>
+                <li>世界圈<span class="ia__sub">更大范围的低碳动态</span></li>
+              </ul>
+            </div>
+
+            <div class="ia__col" data-reveal style="--i:2">
+              <h3>碳计划</h3>
+              <p class="ia__role">做</p>
+              <ul class="ia__list">
+                <li>知识绿库<span class="ia__sub">低碳知识的分主题合集</span></li>
+                <li>低碳活动<span class="ia__sub">可以报名参加的线下活动</span></li>
+                <li>制定碳计划<span class="ia__sub">今日清单，打卡即记账</span></li>
+              </ul>
+            </div>
+
+            <div class="ia__col" data-reveal style="--i:3">
+              <h3>碳集市</h3>
+              <p class="ia__role">换</p>
+              <ul class="ia__list">
+                <li>交易闲置物<span class="ia__sub">低碳商品与二手流转</span></li>
+                <li>筛选与排序<span class="ia__sub">按销量、价格、品牌、评价</span></li>
+              </ul>
+            </div>
+
+            <div class="ia__col" data-reveal style="--i:4">
+              <h3>碳主页</h3>
+              <p class="ia__role">看自己</p>
+              <ul class="ia__list">
+                <li>个人信息主页<span class="ia__sub">资料、关注与粉丝</span></li>
+                <li>我的发布<span class="ia__sub">自己发过的动态与互动数据</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="t-meta mt-6">信息架构据实训文档里的架构图重绘：五个分支改用页面自己的排版层级表现，不沿用思维导图的连线与彩色框。</p>
+        </div>
+      </section>
+
+      <!-- ===== 3 界面 ===== -->
+      <section class="section wrap" id="screens" aria-labelledby="screens-h">
+        <div class="section__head">
+          <h2 class="t-head" id="screens-h">界面</h2>
+        </div>
+        <p class="measure">五个标签栏一级页。底部标签栏固定五个入口，图片和卡片承担内容，绿色只留给状态和行动。</p>
+
+        <div class="screens screens--5">
+          <figure data-reveal>
+            <img src="works/_optimized/lvtan/lvtan-news.webp" alt="碳资讯页，低碳资讯列表" loading="lazy" decoding="async">
+            <figcaption>碳资讯</figcaption>
+          </figure>
+          <figure data-reveal style="--i:1">
+            <img src="works/_optimized/lvtan/lvtan-circle.webp" alt="碳圈页，碳友圈动态" loading="lazy" decoding="async">
+            <figcaption>碳圈</figcaption>
+          </figure>
+          <figure data-reveal style="--i:2">
+            <img src="works/_optimized/lvtan/lvtan-plan.webp" alt="碳计划页，今日低碳清单与碳科学分析" loading="lazy" decoding="async">
+            <figcaption>碳计划</figcaption>
+          </figure>
+          <figure data-reveal style="--i:3">
+            <img src="works/_optimized/lvtan/lvtan-market.webp" alt="碳集市页，低碳商品列表与筛选" loading="lazy" decoding="async">
+            <figcaption>碳集市</figcaption>
+          </figure>
+          <figure data-reveal style="--i:4">
+            <img src="works/_optimized/lvtan/lvtan-home.webp" alt="碳主页，个人信息与我的发布" loading="lazy" decoding="async">
+            <figcaption>碳主页</figcaption>
+          </figure>
+        </div>
+
+        <div class="screens screens--4 mt-6">
+          <figure data-reveal>
+            <img src="works/_optimized/lvtan/lvtan-splash.webp" alt="启动页" loading="lazy" decoding="async">
+            <figcaption>启动页</figcaption>
+          </figure>
+          <figure data-reveal style="--i:1">
+            <img src="works/_optimized/lvtan/lvtan-login.webp" alt="登录页" loading="lazy" decoding="async">
+            <figcaption>登录</figcaption>
+          </figure>
+          <figure data-reveal style="--i:2">
+            <img src="works/_optimized/lvtan/lvtan-reg.webp" alt="注册页" loading="lazy" decoding="async">
+            <figcaption>注册</figcaption>
+          </figure>
+          <figure data-reveal style="--i:3">
+            <img src="works/_optimized/lvtan/lvtan-msg.webp" alt="消息页" loading="lazy" decoding="async">
+            <figcaption>消息</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== 4 设计规范 ===== -->
+      <section class="section section--field" id="system" aria-labelledby="system-h">
+        <div class="wrap">
+          <div class="section__head">
+            <h2 class="t-head" id="system-h">设计规范</h2>
+          </div>
+          <p class="measure">这份规范是写给五个人共用的：字号、间距、图标尺寸先定死，页面才可能长得像一家人。它同时也是这个项目最实际的产出。</p>
+
+          <div class="spec">
+            <div class="spec__row" data-reveal>
+              <p class="spec__label">色彩 · 情绪版</p>
+              <div class="swatches">
+                <div class="swatch swatch--light" style="background:#849f77">#849F77<br>墨绿</div>
+                <div class="swatch swatch--light" style="background:#81b0b2">#81B0B2<br>淡蓝</div>
+                <div class="swatch swatch--light" style="background:#d6ead4">#D6EAD4<br>浅绿</div>
+                <div class="swatch swatch--light" style="background:#eef2c8">#EEF2C8<br>浅黄</div>
+                <div class="swatch swatch--deep" style="background:#00738c">#00738C<br>深蓝</div>
+              </div>
+              <p>墨绿是主色，代表环保与可持续；淡蓝、浅绿、浅黄做辅助和分组；深蓝用于次级按钮。红橙单独留给警示与重要信息，不参与装饰。</p>
+            </div>
+
+            <div class="spec__row" data-reveal style="--i:1">
+              <p class="spec__label">字体与排版</p>
+              <p>苹方一套：标题 18px，正文 14px，行高统一 1.5 倍。</p>
+              <p>字间距保持默认，靠字重和留白分层，不靠加粗堆叠。</p>
+            </div>
+
+            <div class="spec__row" data-reveal>
+              <p class="spec__label">图标与间距</p>
+              <p>图标统一 32×32，简洁风格，只做选中与未选中两态。</p>
+              <p>页面边距 20，相邻元素间距 8–12，卡片之间 24，三个数字定死，五个人的页面才拼得上。</p>
+            </div>
+
+            <div class="spec__row" data-reveal style="--i:1">
+              <p class="spec__label">设备基准</p>
+              <p>iPhone 11 Pro Max，1242×2688，458 PPI。</p>
+              <p>状态栏 132，导航栏 132，标签栏 147，按官方规范切，不自己发挥。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 5 反思 ===== -->
+      <section class="section wrap" id="reflection" aria-labelledby="reflection-h">
+        <div class="section__head">
+          <h2 class="t-head" id="reflection-h">反思</h2>
+        </div>
+
+        <div class="duo">
+          <div data-reveal>
+            <p>两周里最有用的一件事，是先定规范再画页面。字号、间距、图标尺寸写在文档里，五个人的页面往一起放的时候，返工明显少了。</p>
+            <p class="mt-3">这也是我第一次意识到，UI 设计里「先对齐规则」比「先画得好看」更省时间。</p>
+          </div>
+
+          <div data-reveal style="--i:1">
+            <p><b>没做完的</b>：碳集市的交易只做到列表，下单流程没画；碳资讯的分类还是静态的，没有真正的筛选。</p>
+            <p class="mt-3"><b>如果重做</b>：我会把「碳计划」提到第一个标签。用户打开这个 App 的动机是「今天做什么」，不是「读一条资讯」。现在默认落在资讯流上，等于把最该做的事放在第二位。</p>
+          </div>
+        </div>
+      </section>
+
+      <nav class="case-next wrap" aria-label="作品导航">
+        <a class="btn btn--text" href="case-xintian.html">← 上一个案例：心田</a>
+        <a class="btn btn--text" href="index.html#works">全部作品 →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__rows">
+        <p class="t-meta">邮箱 · 1441795461@qq.com</p>
+        <p class="t-meta">微信 / 电话 · 13036307601</p>
+        <p class="t-meta">城市 · 重庆</p>
+      </div>
+      <p class="footer__name">Yuan Muqingshan</p>
+      <div class="footer__legal t-meta">
+        <span>© 2026 袁沐青山</span>
+        <span>重庆机电职业技术大学 · 数字媒体技术</span>
+      </div>
+    </div>
+  </footer>
+  <!-- 右侧锚点：桌面专属，手机上整块隐藏 -->
+  <nav class="rail" aria-label="页面区块" data-rail>
+    <a class="rail__item" href="#background" aria-label="背景与用户" data-label="背景与用户"><span class="rail__tick"></span></a>
+    <a class="rail__item" href="#ia" aria-label="信息架构" data-label="信息架构"><span class="rail__tick"></span></a>
+    <a class="rail__item" href="#screens" aria-label="界面" data-label="界面"><span class="rail__tick"></span></a>
+    <a class="rail__item" href="#system" aria-label="设计规范" data-label="设计规范"><span class="rail__tick"></span></a>
+    <a class="rail__item" href="#reflection" aria-label="反思" data-label="反思"><span class="rail__tick"></span></a>
+  </nav>
+
+  <button class="to-top" type="button" data-to-top aria-label="回到顶部">
+    <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M8 13V3.5M3.5 8 8 3.5 12.5 8"/>
+    </svg>
+  </button>
+</body>
+</html>

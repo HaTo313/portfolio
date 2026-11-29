@@ -1,0 +1,438 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>袁沐青山｜UI/UX 与视觉设计师 · 作品集</title>
+  <meta name="description" content="袁沐青山，重庆机电职业技术大学数字媒体技术专业 2026 届。UI/UX 与视觉设计师，作品集包含心田、绿碳两个 App 的完整设计过程，以及 C4D 渲染、AE 动效与商业插画。">
+  <meta name="theme-color" content="#ddd6c6">
+
+  <link rel="preload" href="assets/fonts/imbue-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/albert-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script src="assets/js/reveal.js" defer></script>
+  <script src="assets/js/media.js" defer></script>
+  <script src="assets/js/stages.js" defer></script>
+  <script src="assets/js/compare.js" defer></script>
+  <script src="assets/js/scroll-ui.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__mark" href="index.html">袁沐青山</a>
+      <nav aria-label="主导航">
+        <ul class="nav__links">
+          <li><a href="#works">作品</a></li>
+          <li><a href="#motion">3D 与动效</a></li>
+          <li><a href="#illustration">插画</a></li>
+          <li><a href="#about">关于</a></li>
+          <li><a href="#contact">联系</a></li>
+        </ul>
+      </nav>
+      <a class="nav__cta" href="resume.pdf" download>下载简历</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== 首屏：左半陈述，右半标本墙 ===== -->
+    <section class="hero split">
+      <div class="split__panel hero__panel">
+        <h1 class="hero__claim t-disp">把界面，<br>拆开看。</h1>
+
+        <div class="hero__foot">
+          <p class="hero__note">袁沐青山，UI/UX 与视觉设计师。数字媒体技术专业 2026 届，以界面与交互设计为主，兼做三维动效与商业插画。</p>
+          <div class="hero__actions">
+            <a class="btn" href="#works">查看作品</a>
+            <a class="btn btn--text" href="#contact">联系我</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="split__pin">
+        <div class="mosaic">
+          <div class="tile">
+            <img src="works/_optimized/xintian/map-tile.webp" alt="心田 App 地图页，营地点位与探索路径" decoding="async">
+            <span class="t-meta">心田 · 地图</span>
+          </div>
+          <div class="tile">
+            <img src="works/_optimized/lvtan/lvtan-home.webp" alt="绿碳 App 碳主页，个人发布与低碳积分" decoding="async">
+            <span class="t-meta">绿碳 · 碳主页</span>
+          </div>
+          <div class="tile">
+            <img src="works/_optimized/motion/c4d-purifier.webp" alt="C4D 渲染的净水器产品图" decoding="async">
+            <span class="t-meta">净水器 · C4D</span>
+          </div>
+          <div class="tile">
+            <img src="works/_optimized/motion/c4d-oximeter.webp" alt="C4D 渲染的血氧测量仪产品图" decoding="async">
+            <span class="t-meta">血氧仪 · C4D</span>
+          </div>
+          <div class="tile tile--wide tile--dark">
+            <img src="works/_optimized/xintian/social-tile.webp" alt="心田 App 同好社交页，营地同好动态" decoding="async">
+            <span class="t-meta">心田 · 同好社区</span>
+          </div>
+          <div class="tile">
+            <img src="works/_optimized/illustration/ill-bottle-anatomy.webp" alt="蓝色酒瓶包装的解剖图" loading="lazy" decoding="async">
+            <span class="t-meta">酒瓶 · 解剖</span>
+          </div>
+          <div class="tile">
+            <img src="works/_optimized/illustration/ill-furniture.webp" alt="家具品牌商业 banner 插画" loading="lazy" decoding="async">
+            <span class="t-meta">家具 · 商业 banner</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 精选界面：两个 stage ===== -->
+    <section class="section" id="works" aria-labelledby="works-h">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="t-head" id="works-h">精选界面</h2>
+          <p class="t-meta">2 个项目 · 十个可点原型</p>
+        </div>
+        <p class="measure">两个 App，一条完整的路：从调研和信息架构，到界面和能点的原型。左边读，右边跟着换屏。</p>
+      </div>
+
+      <article class="stage" data-stage>
+        <div class="stage__text">
+          <h3 class="stage__title">心田</h3>
+          <p class="t-meta">2026 届毕业设计 · 核心主创</p>
+          <p class="stage__lead">露营 App。把「找营地、备装备、遇险求助、回程记录」四件事，压进四个模块里。</p>
+          <ol class="stage__steps">
+            <li data-step="0" aria-current="true"><b>地图是入口</b><span>全屏浏览，省份名和区块同步高亮；点营地图标弹出卡片，5 秒不动自己收起。</span></li>
+            <li data-step="1"><b>工具页</b><span>出发前的清单：必备给模板，自定义留给自己；常用项点一下爱心，下次不用重找。</span></li>
+            <li data-step="2"><b>同好会</b><span>单列动态，点赞和评论都在原位完成；点图片上的地址标签，直接回到地图上那个点。</span></li>
+          </ol>
+          <a class="btn btn--text" href="case-xintian.html">查看完整案例 →</a>
+        </div>
+        <div class="stage__pin">
+          <figure class="stage__shot">
+            <img class="is-on" src="works/_optimized/xintian/map-page.webp" alt="心田 App 地图页">
+            <img src="works/_optimized/xintian/tools-page.webp" alt="心田 App 工具页，必备工具清单">
+            <img src="works/_optimized/xintian/social-page.webp" alt="心田 App 同好会动态流">
+          </figure>
+        </div>
+      </article>
+
+      <article class="stage" data-stage>
+        <div class="stage__text">
+          <h3 class="stage__title">绿碳</h3>
+          <p class="t-meta">课程项目 · 核心主创 · 两周</p>
+          <p class="stage__lead">低碳生活 App。用碳计划、碳圈、碳集市三件事，把「减碳」拆成每天能做的小动作。</p>
+          <ol class="stage__steps">
+            <li data-step="0" aria-current="true"><b>碳主页</b><span>我的发布和低碳积分放在一屏，说清「我今天做了什么」。</span></li>
+            <li data-step="1"><b>碳计划</b><span>今日清单：骑行、种树、看一条低碳知识，打卡即记账，月底看碳科学分析。</span></li>
+            <li data-step="2"><b>碳集市</b><span>积分换实物，把「省下来的碳」变成「换得到的东西」，这是把行为留住的办法。</span></li>
+          </ol>
+          <a class="btn btn--text" href="case-lvtan.html">查看完整案例 →</a>
+        </div>
+        <div class="stage__pin">
+          <figure class="stage__shot">
+            <img class="is-on" src="works/_optimized/lvtan/lvtan-home.webp" alt="绿碳 App 碳主页">
+            <img src="works/_optimized/lvtan/lvtan-plan.webp" alt="绿碳 App 碳计划页，今日低碳清单">
+            <img src="works/_optimized/lvtan/lvtan-market.webp" alt="绿碳 App 碳集市页，低碳商品列表">
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== 3D 与动效 ===== -->
+    <section class="section section--surface" id="motion" aria-labelledby="motion-h">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="t-head" id="motion-h">3D 与动效</h2>
+          <p class="t-meta">C4D · AE · 24 节气</p>
+        </div>
+        <p class="measure">界面之外的另一半：建模、渲染、动效。这些能力让我在提方案的时候，知道它最后能不能做出来、做出来要多久。</p>
+
+        <h3 class="sub-head">C4D 产品与场景</h3>
+        <p class="sub-note">四张渲染，两段成片。点击封面播放。</p>
+
+        <div class="c4d-grid">
+          <figure data-reveal>
+            <img src="works/_optimized/motion/c4d-purifier.webp" alt="C4D 渲染的净水器，白色机身与环形背景" loading="lazy" decoding="async">
+            <figcaption>净水器 · 产品渲染</figcaption>
+          </figure>
+          <figure data-reveal style="--i:1">
+            <img src="works/_optimized/motion/c4d-oximeter.webp" alt="C4D 渲染的血氧测量仪，橙色机身" loading="lazy" decoding="async">
+            <figcaption>血氧测量仪 · 产品渲染</figcaption>
+          </figure>
+          <figure data-reveal>
+            <img src="works/_optimized/motion/c4d-scene.webp" alt="C4D 搭建的电商产品场景" loading="lazy" decoding="async">
+            <figcaption>电商场景 · 场景搭建</figcaption>
+          </figure>
+          <figure data-reveal style="--i:1">
+            <img src="works/_optimized/motion/c4d-building.webp" alt="C4D 渲染的卡通建筑" loading="lazy" decoding="async">
+            <figcaption>卡通建筑 · 场景搭建</figcaption>
+          </figure>
+
+          <figure class="video-card" data-video data-reveal>
+            <video preload="none" playsinline poster="works/_optimized/motion/c4d-lens.jpg">
+              <source src="works/_optimized/motion/c4d-lens.mp4" type="video/mp4">
+            </video>
+            <button class="play" type="button" aria-label="播放《镜头拆解动画》"><span>播放</span></button>
+            <span class="dur">0:05</span>
+            <figcaption>镜头拆解动画</figcaption>
+          </figure>
+
+          <figure class="video-card" data-video data-reveal style="--i:1">
+            <video preload="none" playsinline poster="works/_optimized/motion/c4d-hbn.jpg">
+              <source src="works/_optimized/motion/c4d-hbn.mp4" type="video/mp4">
+            </video>
+            <button class="play" type="button" aria-label="播放《HBN 广告动画》"><span>播放</span></button>
+            <span class="dur">0:20</span>
+            <figcaption>HBN 广告动画 · 大广赛</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="sub-head">AE 动效</h3>
+        <p class="sub-note">十六段练习，从走路循环到图标变形。进入视口自动播放。</p>
+
+        <div class="ae-wall">
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-walk.jpg"><source src="works/_optimized/motion/ae-walk.mp4" type="video/mp4"></video>
+            <figcaption>行走循环</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-ball.jpg"><source src="works/_optimized/motion/ae-ball.mp4" type="video/mp4"></video>
+            <figcaption>小球弹跳</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-camera.jpg"><source src="works/_optimized/motion/ae-camera.mp4" type="video/mp4"></video>
+            <figcaption>相机平移</figcaption>
+          </figure>
+          <figure class="ae-item ae-item--w" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-tetris.jpg"><source src="works/_optimized/motion/ae-tetris.mp4" type="video/mp4"></video>
+            <figcaption>俄罗斯方块</figcaption>
+          </figure>
+          <figure class="ae-item ae-item--w" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-icon.jpg"><source src="works/_optimized/motion/ae-icon.mp4" type="video/mp4"></video>
+            <figcaption>图标变形</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-run.jpg"><source src="works/_optimized/motion/ae-run.mp4" type="video/mp4"></video>
+            <figcaption>奔跑</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-run1.jpg"><source src="works/_optimized/motion/ae-run1.mp4" type="video/mp4"></video>
+            <figcaption>奔跑 · 二版</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-button.jpg"><source src="works/_optimized/motion/ae-button.mp4" type="video/mp4"></video>
+            <figcaption>按钮点击反馈</figcaption>
+          </figure>
+          <figure class="ae-item ae-item--w" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-furniture.jpg"><source src="works/_optimized/motion/ae-furniture.mp4" type="video/mp4"></video>
+            <figcaption>家具变形</figcaption>
+          </figure>
+          <figure class="ae-item ae-item--w" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-tree.jpg"><source src="works/_optimized/motion/ae-tree.mp4" type="video/mp4"></video>
+            <figcaption>树摇摆</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-boat.jpg"><source src="works/_optimized/motion/ae-boat.mp4" type="video/mp4"></video>
+            <figcaption>漂船</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-loop.jpg"><source src="works/_optimized/motion/ae-loop.mp4" type="video/mp4"></video>
+            <figcaption>递归循环</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-step1.jpg"><source src="works/_optimized/motion/ae-step1.mp4" type="video/mp4"></video>
+            <figcaption>小碎步</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-step2.jpg"><source src="works/_optimized/motion/ae-step2.mp4" type="video/mp4"></video>
+            <figcaption>小偷步</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-gun.jpg"><source src="works/_optimized/motion/ae-gun.mp4" type="video/mp4"></video>
+            <figcaption>枪械后坐</figcaption>
+          </figure>
+          <figure class="ae-item" data-reveal>
+            <video data-clip muted loop playsinline preload="none" poster="works/_optimized/motion/ae-walk2.jpg"><source src="works/_optimized/motion/ae-walk2.mp4" type="video/mp4"></video>
+            <figcaption>行走 · 重制</figcaption>
+          </figure>
+        </div>
+
+        <h3 class="sub-head">蓝桥杯 · 24 节气</h3>
+        <p class="sub-note">参赛作品，冬季六个节气加一段收尾。点击封面播放。</p>
+
+        <div class="sol-grid">
+          <figure class="video-card" data-video data-reveal>
+            <video preload="none" playsinline poster="works/_optimized/motion/sol-lidong.jpg"><source src="works/_optimized/motion/sol-lidong.mp4" type="video/mp4"></video>
+            <button class="play" type="button" aria-label="播放《立冬》"><span>播放</span></button>
+            <span class="dur">0:10</span>
+            <figcaption>立冬</figcaption>
+          </figure>
+          <figure class="video-card" data-video data-reveal style="--i:1">
+            <video preload="none" playsinline poster="works/_optimized/motion/sol-xiaoxue.jpg"><source src="works/_optimized/motion/sol-xiaoxue.mp4" type="video/mp4"></video>
+            <button class="play" type="button" aria-label="播放《小雪》"><span>播放</span></button>
+            <span class="dur">0:10</span>
+            <figcaption>小雪</figcaption>
+          </figure>
+          <figure class="video-card" data-video data-reveal style="--i:2">
+            <video preload="none" playsinline poster="works/_optimized/motion/sol-daxue.jpg"><source src="works/_optimized/motion/sol-daxue.mp4" type="video/mp4"></video>
+            <button class="play" type="button" aria-label="播放《大雪》"><span>播放</span></button>
+            <span class="dur">0:10</span>
+            <figcaption>大雪</figcaption>
+          </figure>
+          <figure class="video-card" data-video data-reveal>
+            <video preload="none" playsinline poster="works/_optimized/motion/sol-dongzhi.jpg"><source src="works/_optimized/motion/sol-dongzhi.mp4" type="video/mp4"></video>
+            <button class="play" type="button" aria-label="播放《冬至》"><span>播放</span></button>
+            <span class="dur">0:10</span>
+            <figcaption>冬至</figcaption>
+          </figure>
+          <figure class="video-card" data-video data-reveal style="--i:1">
+            <video preload="none" playsinline poster="works/_optimized/motion/sol-xiaohan.jpg"><source src="works/_optimized/motion/sol-xiaohan.mp4" type="video/mp4"></video>
+            <button class="play" type="button" aria-label="播放《小寒》"><span>播放</span></button>
+            <span class="dur">0:10</span>
+            <figcaption>小寒</figcaption>
+          </figure>
+          <figure class="video-card" data-video data-reveal style="--i:2">
+            <video preload="none" playsinline poster="works/_optimized/motion/sol-dahan.jpg"><source src="works/_optimized/motion/sol-dahan.mp4" type="video/mp4"></video>
+            <button class="play" type="button" aria-label="播放《大寒》"><span>播放</span></button>
+            <span class="dur">0:14</span>
+            <figcaption>大寒</figcaption>
+          </figure>
+          <figure class="video-card" data-video data-reveal>
+            <video preload="none" playsinline poster="works/_optimized/motion/sol-end.jpg"><source src="works/_optimized/motion/sol-end.mp4" type="video/mp4"></video>
+            <button class="play" type="button" aria-label="播放《收尾》"><span>播放</span></button>
+            <span class="dur">0:10</span>
+            <figcaption>收尾</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 插画 ===== -->
+    <section class="section" id="illustration" aria-labelledby="illustration-h">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="t-head" id="illustration-h">插画</h2>
+          <p class="t-meta">7 件</p>
+        </div>
+        <p class="measure">商业 banner、矢量与图标、产品视觉三组。这一组刻意放大画幅、放松排布，让画面自己说话。</p>
+
+        <div class="ill-row ill-row--banner">
+          <figure data-reveal>
+            <img src="works/_optimized/illustration/ill-furniture.webp" alt="家具品牌商业 banner，产品与价格信息排版" loading="lazy" decoding="async">
+            <figcaption>家具 · 商业 banner</figcaption>
+          </figure>
+          <figure data-reveal style="--i:1">
+            <img src="works/_optimized/illustration/ill-concert.webp" alt="演唱会主视觉 banner" loading="lazy" decoding="async">
+            <figcaption>演唱会 · 主视觉</figcaption>
+          </figure>
+        </div>
+
+        <div class="ill-row ill-row--icons">
+          <figure data-reveal>
+            <img src="works/_optimized/illustration/ill-vector.webp" alt="矢量插画作品" loading="lazy" decoding="async">
+            <figcaption>矢量插画</figcaption>
+          </figure>
+          <figure data-reveal style="--i:1">
+            <img src="works/_optimized/illustration/ill-icon1.webp" alt="图标插画一组，第一张" loading="lazy" decoding="async">
+            <figcaption>图标插画 · 一</figcaption>
+          </figure>
+          <figure data-reveal style="--i:2">
+            <img src="works/_optimized/illustration/ill-icon2.webp" alt="图标插画一组，第二张" loading="lazy" decoding="async">
+            <figcaption>图标插画 · 二</figcaption>
+          </figure>
+        </div>
+
+        <div class="compare" data-compare>
+          <img class="compare__before" src="works/_optimized/illustration/ill-bottle.webp" alt="蓝色酒瓶包装设计成品图">
+          <div class="compare__after">
+            <img src="works/_optimized/illustration/ill-bottle-anatomy.webp" alt="同一支蓝色酒瓶的解剖图，标注结构与比例">
+          </div>
+          <div class="compare__handle" aria-hidden="true"></div>
+          <span class="compare__label compare__label--a">解剖</span>
+          <span class="compare__label compare__label--b">成品</span>
+          <input class="compare__range" type="range" min="0" max="100" value="50" step="1"
+                 aria-label="左右拖动，对比酒瓶的成品图与解剖图">
+        </div>
+        <p class="t-meta mt-3">拖动中间那条线：左边是解剖图，右边是成品。同一个东西，两种看法。</p>
+      </div>
+    </section>
+
+    <!-- ===== 关于 ===== -->
+    <section class="section section--surface" id="about" aria-labelledby="about-h">
+      <div class="wrap about">
+        <figure class="about__portrait" data-reveal>
+          <img src="works/_optimized/about/portrait.webp" alt="袁沐青山的人像照片" width="440" height="640">
+        </figure>
+        <div class="about__col" data-reveal style="--i:1">
+          <div class="section__head">
+            <h2 class="t-head" id="about-h">关于</h2>
+          </div>
+          <p>我是袁沐青山，重庆机电职业技术大学数字媒体技术专业 2026 届。</p>
+          <p class="mt-3">四年里做得最多的是界面，其次是把东西做出来：C4D 建模渲染、AE 动效、插画。数字媒体这个专业的好处是，一个想法从草图到成片，中间那几道工序我都能自己走一遍。所以提方案的时候，我大概知道它能不能做出来、要做多久。</p>
+          <p class="mt-3">心田是毕业设计，从问卷、访谈、竞品分析一路做到九个可点的原型；绿碳是两周的课程作业，练的是在短周期里仍然守住界面规范。一个练深度，一个练速度。</p>
+          <p class="mt-3">中间还做过两份工作：新东方的助教（2024.11–2025.10），和一家网络安全公司的运维（2025.10–2026.06）。一份练的是把复杂的事讲明白，一份练的是在出问题的现场找到原因。都不在设计岗上，但都用得上。</p>
+          <p class="mt-3">现在找 UI/UX 与视觉设计师的工作，希望在重庆。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 联系 ===== -->
+    <section class="section" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="t-head" id="contact-h">联系</h2>
+        </div>
+
+        <div class="contact">
+          <div>
+            <p class="contact__prompt">找一个做界面的人？</p>
+            <p class="contact__note">留个邮箱或一句话，点发送会打开你的邮件客户端。也可以直接写信或打电话。</p>
+
+            <form class="contact__form" action="mailto:1441795461@qq.com" method="get" enctype="text/plain">
+              <label class="visually-hidden" for="contact-subject">留言</label>
+              <input id="contact-subject" name="subject" type="text" placeholder="你的邮箱，或者一句话">
+              <button class="btn" type="submit">发送</button>
+            </form>
+          </div>
+
+          <dl class="contact__rows">
+            <div><dt>邮箱</dt><dd>1441795461@qq.com</dd></div>
+            <div><dt>微信</dt><dd>13036307601</dd></div>
+            <div><dt>城市</dt><dd>重庆</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__rows">
+        <p class="t-meta">邮箱 · 1441795461@qq.com</p>
+        <p class="t-meta">微信 / 电话 · 13036307601</p>
+        <p class="t-meta">城市 · 重庆</p>
+      </div>
+      <p class="footer__name">Yuan Muqingshan</p>
+      <div class="footer__legal t-meta">
+        <span>© 2026 袁沐青山</span>
+        <span>重庆机电职业技术大学 · 数字媒体技术</span>
+      </div>
+    </div>
+  </footer>
+  <!-- 右侧锚点：桌面专属，手机上整块隐藏 -->
+  <nav class="rail" aria-label="页面区块" data-rail>
+    <a class="rail__item" href="#works" aria-label="精选界面" data-label="精选界面"><span class="rail__tick"></span></a>
+    <a class="rail__item" href="#motion" aria-label="3D 与动效" data-label="3D 与动效"><span class="rail__tick"></span></a>
+    <a class="rail__item" href="#illustration" aria-label="插画" data-label="插画"><span class="rail__tick"></span></a>
+    <a class="rail__item" href="#contact" aria-label="联系" data-label="联系"><span class="rail__tick"></span></a>
+  </nav>
+
+  <button class="to-top" type="button" data-to-top aria-label="回到顶部">
+    <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M8 13V3.5M3.5 8 8 3.5 12.5 8"/>
+    </svg>
+  </button>
+</body>
+</html>
